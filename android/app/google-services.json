@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "364275469926",
+    "project_id": "gestioninventario-8b931",
+    "storage_bucket": "gestioninventario-8b931.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364275469926:android:b1ccc3b9266f6edb74e7a7",
+        "android_client_info": {
+          "package_name": "com.example.gestion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq36cbN0giugPpL73ayUOy45yW_umOUL4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
